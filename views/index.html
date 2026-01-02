@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="../assets/css/index.css">
+    <title>Biblioteca Virtual</title>
+    <link rel="icon" href="../asstes/img/biblioteca.jpg">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="botao1">Home</a>
+            <a href="catalogo.php" class="botao1">Catálogo</a>
+            <a href="form_cliente.php" class="botao1">Cadastrar Clientes</a>
+            <a href="form_livro.php" class="botao1">Cadastrar Livro</a>
+            <a href="form_emprestimo.php" class="botao1">Empréstimo</a>
+            <a href="form_devolucao.php" class="botao1">Devolução</a>
+            <a href="sobre.html" class="botao1">Sobre nós</a>
+            <a href="../actions/login.proc.php" class="botao1">Login</a>
+            <a href="../actions/logout.php" class="botao1">Sair</a>
+        </nav>
+    </header>
+
+    <div id="pond">
+        <img src="https://png.pngtree.com/background/20230527/original/pngtree-an-old-bookcase-in-a-library-picture-image_2760144.jpg"
+            style="width: 2000px;">
+    </div>
+    <h1>Biblioteca Virtual</h1>
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+    </div>
+    <footer>
+        <p>2024 Biblioteca Virtual - Todos os direitos reservados</p>
+    </footer>
+</body>
+
+</html>
